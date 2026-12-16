@@ -1,0 +1,78 @@
+/* 全体設定 */
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+/* ページ全体 */
+body {
+font-family: sans-serif;
+background-color: #f5f5f5;
+display: flex;
+justify-content: center;
+align-items: center;
+min-height: 100vh;
+}
+
+/* 電卓本体 */
+.calculator {
+width: 340px;
+padding: 20px;
+background-color: #ffffff;
+border: 1px solid #cccccc;
+border-radius: 10px;
+box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* 表示画面 */
+#display {
+width: 100%;
+height: 60px;
+margin-bottom: 10px;
+padding: 10px;
+background-color: #252020;
+color: white;
+font-size: 30px;
+text-align: right;
+overflow: hidden;
+}
+
+/* ボタン配置 */
+.buttons {
+display: grid;
+grid-template-columns: repeat(4, 1fr);
+gap: 5px;
+}
+
+/* ボタン共通 */
+button {
+height: 50px;
+font-size: 22px;
+border: 1px solid #777777;
+border-radius: 8px;
+background-color: #eeeeee;
+cursor: pointer;
+}
+
+/* ボタンを押したとき */
+button:active {
+background-color: #cccccc;
+}
+
+/* ACボタン */
+#clear {
+grid-column: span 2;
+}
+
+/* イコールボタン */
+#equal {
+grid-column: span 2;
+}
+
+/* スマートフォン対応 */
+@media (max-width: 400px) {
+.calculator {
+width: 90%;
+}
+}
